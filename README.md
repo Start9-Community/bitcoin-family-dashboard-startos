@@ -35,7 +35,7 @@
 
 ## Image and Container Runtime
 
-One image, built by this repo's `Dockerfile` from the `bitcoin-family-dashboard/` git submodule, which is pinned at an upstream commit — upstream ships no image and no releases. The `Dockerfile` also upgrades the `nginx:1.31.8-alpine` base's CA store and `brotli-libs`, a temporary layer that comes out once that base tag is rebuilt with fixed packages.
+One image, built by this repo's `Dockerfile` from the `bitcoin-family-dashboard/` git submodule, which is pinned at an upstream commit — upstream ships no image and no releases.
 
 | Property      | Value                                                 |
 | ------------- | ----------------------------------------------------- |
